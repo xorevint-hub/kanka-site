@@ -49,6 +49,8 @@ p { margin: 0 0 16px; color: var(--soluk); }
 .dugme:hover { background: var(--vurgu2); transform: translateY(-2px); box-shadow: 0 8px 0 #000; }
 .dugme:active { transform: translateY(4px); box-shadow: 0 2px 0 #000; }
 .dugme-kucuk { padding: 8px 18px; font-size: 15px; box-shadow: 0 4px 0 #000; }
+.dugme-kick { background: #53fc18; margin-right: -16px; }
+.dugme-kick:hover { background: #7dff4f; }
 .dugme-buyuk { font-size: 19px; padding: 18px 30px; border-radius: 18px; }
 
 /* Giriş */
@@ -232,7 +234,8 @@ details p { padding-bottom: 20px; margin: 0; }
   .giris { padding: 44px 0 56px; }
   .giris-ic, .ikili, .indir-kart { grid-template-columns: 1fr; gap: 44px; }
   .ust nav { display: none; }
-  .ust-ic { justify-content: space-between; }
+  .ust-ic { justify-content: space-between; gap: 12px; }
+  .dugme-kick { margin-left: auto; margin-right: 0; }
   .rakam-ic { grid-template-columns: repeat(2, 1fr); }
   .rakamlar::before, .rakamlar::after { width: 50px; }
   .indir-kart { padding: 40px 32px; }
